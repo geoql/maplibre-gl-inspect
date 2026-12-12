@@ -57,7 +57,7 @@
   "scripts": {
     "build": "vp pack",
     "check": "vp check",
-    "test": "vp test run",
+    "test": "vp test run && node scripts/check-peer-range.mjs",
     "prepare": "is-ci || husky",
     "lint": "vp lint",
     "lint:fix": "vp lint --fix",
@@ -88,7 +88,7 @@
     "wrangler": "^4.173.1"
   },
   "peerDependencies": {
-    "maplibre-gl": "^6.22.0"
+    "maplibre-gl": ">=5.0.0"
   },
   "devEngines": {
     "runtime": {
