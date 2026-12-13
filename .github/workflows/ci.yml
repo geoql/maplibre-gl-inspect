@@ -15,7 +15,11 @@ jobs:
   check:
     name: Lint & Typecheck
     runs-on: ubuntu-latest
-    if: ${{ github.event_name != 'pull_request' || !startsWith(github.head_ref, 'release-please') }}
+    # No skip for release-please PRs. `Lint & Typecheck` is a required check on
+    # main, and a skipped required check is not a satisfied one: GitHub answered
+    # "the base branch policy prohibits the merge" on #546 because this job never
+    # ran there. The release PR only writes version strings and a changelog, so the
+    # checks cost a few minutes and prove the release.
     steps:
       - name: Checkout
         uses: actions/checkout@v7
