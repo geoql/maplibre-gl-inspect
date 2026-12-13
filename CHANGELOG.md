@@ -7,6 +7,21 @@
 
 
 
+## [0.0.14](https://github.com/geoql/maplibre-gl-inspect/compare/v0.0.13...v0.0.14) (2026-12-13)
+
+
+### Bug Fixes
+
+* **ci:** run the required checks on the release PR too ([3bc3480](https://github.com/geoql/maplibre-gl-inspect/commit/3bc3480f54ed54513abf0b46e202d3620c96a115))
+* **ci:** run the required checks on the release PR too ([4c4b2ac](https://github.com/geoql/maplibre-gl-inspect/commit/4c4b2ac67099d4825dc67ac3c2f4546923703284))
+* **release:** keep the published peer range, and let GitHub sign the release ([9e075a6](https://github.com/geoql/maplibre-gl-inspect/commit/9e075a687646378048f43995115b0fc0eccc4277))
+* **release:** keep the published peer range, and let GitHub sign the release ([8cbce41](https://github.com/geoql/maplibre-gl-inspect/commit/8cbce4118687867cff92277c7ec04e118da8a400))
+
+
+### Miscellaneous
+
+* **deps:** upgrade every dependency to its latest release ([#545](https://github.com/geoql/maplibre-gl-inspect/issues/545)) ([09ee26b](https://github.com/geoql/maplibre-gl-inspect/commit/09ee26b50d5546066294cab631f418fd3d46c1e2))
+
 ## [0.0.13](https://github.com/geoql/maplibre-gl-inspect/compare/v0.0.12...v0.0.13) (2026-11-26)
 
 
